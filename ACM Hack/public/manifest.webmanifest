@@ -1,0 +1,14 @@
+{
+  "name": "ParkZone",
+  "short_name": "ParkZone",
+  "description": "Find parking and essential facilities near pilgrimage destinations.",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#f7f8f4",
+  "background_color": "#f7f8f4",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

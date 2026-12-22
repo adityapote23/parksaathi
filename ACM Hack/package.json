@@ -1,0 +1,42 @@
+{
+  "name": "parkzone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "dev:demo": "vite --mode demo",
+    "build:demo": "tsc --noEmit && vite build --mode demo",
+    "android:sync": "npm run build:demo && cap sync android",
+    "android:apk": "npm run android:sync && (cd android && ./gradlew assembleDebug) && mkdir -p downloads && cp android/app/build/outputs/apk/debug/app-debug.apk downloads/ParkZone-Android.apk"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/geolocation": "^8.2.6",
+    "@capacitor/share": "^8.0.3",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@supabase/supabase-js": "^2.89.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "1.66.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/leaflet": "^1.9.20",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^6.0.3",
+    "vite": "8.4.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ParkZone: Mobile Preview",
+      "type": "shell",
+      "command": "npm run dev:demo",
+      "osx": { "command": "export PATH=\"$HOME/.local/bin:$PATH\"; npm run dev:demo" },
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}
